@@ -1,0 +1,23 @@
+@import url('style.css');
+
+table{
+    width: 100%;
+     border-collapse: collapse;
+}
+
+thead{
+    background-color: #e03b88;
+    color: rgb(255, 240, 248);
+}
+
+td{
+    color: rgb(255, 240, 248);
+    text-align: center;
+    padding: 15px;
+}
+
+tfoot td{
+    background-color: #e03b88;
+    color: rgb(255, 240, 248);
+}
+

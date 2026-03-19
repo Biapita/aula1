@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    background-color: rgb(251, 200, 222);
+     font-family: "Cabin", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400px;
+    margin: auto;
+    
+  
+}
+
+.cabecalho{
+    background-color:rgb(254, 139, 189) ;
+      color: aliceblue;
+      text-align: center;
+      padding: 20px;
+   
+}
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    background-color: rgb(251, 204, 228);
+    position: relative;
+  padding: 10px 0;
+  
+}
+
+h1{
+    color: aliceblue;
+}
+
+.cabecalho-menu-img{
+   width: 120px;
+   position: absolute;
+   left: 20px;
+   bottom: 0;
+}
+  .menu{
+    display: flex;
+    gap: 30px;
+    
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: rgb(107, 41, 72);
+    font-weight: bold;
+    
+}
+
+.menu a:hover{
+    background-color: rgb(253, 192, 218);
+    color:rgb(254, 139, 189);
+    border-radius: 50px;
+    transition: 350ms ease;
+}
+
+.principal{
+display: flex;
+flex-direction: column;
+gap: 15px;
+padding: 15px;
+}
+
+principal-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subtitulo{
+    color: rgb(107, 41, 72);
+    font-size: 20px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: #e03b88;
+}
+
+input[type="text"], input[type="password"], input [type="date"], input [type="email"]{
+    width: 40%;
+    padding: 0px;
+    border: solid 2px rgb(107, 41, 72);
+    border-radius: 4px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: rgb(211, 94, 149)
+}
+
+input[type=file]{
+     padding: 0px;
+    border: solid 2px rgb(107, 41, 72);
+    border-radius: 4px;
+}
+
+.menu-suspenso{
+    cursor: pointer;
+    width: 30%;
+    height: 20px;
+    background-color: transparent;
+    color: rgb(107, 41, 72);
+    
+}
+
+.figure-img{
+    width: 280px;
+}
+
+.rodape{
+    background-color: rgb(254, 139, 189);
+    color: rgb(249, 222, 234);
+    text-align: center;
+    padding: 15px;
+    
+}
+
+.footer-link{
+  color: #e03b88;
+  text-decoration: none;
+  
+}
+
+.footer-link:hover{
+    text-decoration:underline };
